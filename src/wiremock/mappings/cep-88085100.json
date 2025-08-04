@@ -1,0 +1,13 @@
+{
+  "request": {
+    "method": "GET",
+    "urlPath": "/cep/88085100"
+  },
+  "response": {
+    "status": 200,
+    "bodyFileName": "88085100.json",
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}
